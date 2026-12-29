@@ -1,0 +1,4 @@
+lot_id,receipt_no,owner_name,phone,store_name,chamber,variety,purpose,stored_date,sacks_in,kg_per_sack,cost_per_sack,rent_per_kg,rent_paid,loan_taken,loan_interest_pct,loan_repaid,withdrawal_deadline,sacks_damaged,gate_price_per_sack
+L-101,R-9001,Example Farmer One,01710000001,Example Cold Storage,A1,Diamond,food,2026-03-05,200,60,950,6,20000,100000,10,50000,2027-02-15,0,1600
+L-102,R-9002,Example Trader Two,01710000002,Example Cold Storage,A2,Cardinal,food,2026-03-08,100,60,1050,6.75,0,60000,15,0,2026-11-15,0,800
+L-103,R-9003,Example Seed Grower,01710000003,North Example Store,B1,Granola,seed,2026-03-10,40,50,1800,5.5,11000,0,0,0,2027-01-20,0,2700
