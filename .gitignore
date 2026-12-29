@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+dist/
+build/
+*.egg-info/
+# Operator data: real lot/owner rows must never be committed.
+lots.csv
+withdrawals.csv

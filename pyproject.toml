@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alu-cold-storage-guard"
+version = "0.1.0"
+description = "Offline audit of Bangladesh potato cold-storage lots: rent and loan dues, underwater lots, break-even gate price, withdrawal deadlines"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+dependencies = []
+
+[project.scripts]
+alu-cold-storage-guard = "alu_cold_storage_guard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["alu_cold_storage_guard*"]
